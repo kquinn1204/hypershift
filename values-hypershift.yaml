@@ -1,11 +1,11 @@
-# Override values for HyperShift 
-# Define the s3 bucket information  
+# Override values for HyperShift
+# Define the s3 bucket information
 global:
   hypershift:
     oidc:
 # OIDC bucket information: provide regoin and bucketName
-      region: ''
-      bucketName: ''
+      region: us-east-2
+      bucketName: vp-hypershift-state
       
 # AWS S3 Controller for Kubernetes configuration 
 # Only modify this when creating a new s3 bucket for your deployment
